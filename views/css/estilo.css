@@ -1,0 +1,95 @@
+/*Esta hoja de estilos está realizada mediante una IA usando como base la hoja de estilos original*/
+
+/* Paleta de Colores:
+   - Fondo: #fafafa (Blanco suave)
+   - Texto Principal: #37474f (Gris azulado oscuro)
+   - Primario/Acento: #007bff (Azul brillante)
+   - Secundario/Nav: #546e7a (Gris azulado medio)
+*/
+
+/* Reset y Tipografía */
+body {
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 25px; /* Más padding para 'aire' */
+    background-color: #fafafa;
+    color: #37474f;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #007bff; /* Título en color primario */
+    font-weight: 300; /* Fuente más ligera para un look moderno */
+    margin-bottom: 5px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #cfd8dc; /* Línea separadora sutil */
+    margin: 20px 0;
+}
+
+/* ---------------------------------------------------- */
+
+/* Menú de Navegación (Estilo Flotante) */
+nav {
+    background-color: #546e7a;
+    padding: 15px 25px;
+    border-radius: 8px; /* Esquinas más redondeadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil para un efecto 'flotante' */
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: 500;
+    padding: 5px 0;
+    transition: color 0.3s ease; /* Transición para el efecto hover */
+}
+
+nav a:hover {
+    color: #ffc107; /* Acento amarillo vibrante en hover */
+    text-decoration: none;
+}
+
+/* ---------------------------------------------------- */
+
+/* Tablas (Estilo Limpio y Enfocado) */
+table {
+    width: 100%;
+    border-collapse: separate; /* Usar separate para aplicar border-radius */
+    border-spacing: 0;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 8px; /* Redondear toda la tabla */
+    overflow: hidden; /* Asegura que el contenido respete el borde redondeado */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eceff1; /* Solo borde inferior sutil */
+}
+
+table th {
+    background-color: #007bff; /* Fondo del encabezado con color primario */
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 0.05em;
+}
+
+/* Estilo para filas pares/impares para mejor legibilidad */
+table tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+/* Quitar el último borde */
+table tr:last-child td {
+    border-bottom: none;
+}
